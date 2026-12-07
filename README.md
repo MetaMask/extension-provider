@@ -1,3 +1,19 @@
+<table>
+  <tr>
+    <td>
+      <p align="center"><b>⚠️ PLEASE READ ⚠️</b></p>
+      <p align="center">
+        This package has been migrated to the
+        <a href="https://github.com/MetaMask/providers"><code>providers</code></a>
+        repository (specifically the `createExternalExtensionProvider` export), and this repository has been archived. Please note that all
+        future development and feature releases will take place in the
+        <a href="https://github.com/MetaMask/providers"><code>providers</code></a>
+        repository.
+      </p>
+    </td>
+  </tr>
+</table>
+
 # MetaMask Extension Provider
 
 A module for providing a MetaMask [provider](https://github.com/ethereum/wiki/wiki/JavaScript-API#web3currentprovider) to other WebExtensions.
